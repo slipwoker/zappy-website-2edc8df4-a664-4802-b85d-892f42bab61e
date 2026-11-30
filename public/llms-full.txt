@@ -2,13 +2,13 @@
 
 A water-themed attraction or entertainment venue, likely a water park, aquatic center, or similar recreational water destination. The brand revolves around water experiences and aquatic fun.
 
-Source: https://example.com
+Source: https://olam-hamayim.zappy5.app
 
 ---
 
 ## צללו להרפתקה רטובה — עולם המים
 
-URL: https://example.com
+URL: https://olam-hamayim.zappy5.app
 Description: חוויה מימית סוחפת לכל המשפחה עם מגלשות אקסטרים, בריכות גל ובריכות מרגוע. בואו לבלות יום בילוי מושלם עם אינספור אטרקציות מים שישאירו אתכם רטובים ומחויכים. רכשו כרטיסים עוד היום!
 
 צללו להרפתקה רטובה — עולם המים
@@ -648,7 +648,7 @@ Description: חוויה מימית סוחפת לכל המשפחה עם מגלש�
 
 ## מדיניות פרטיות
 
-URL: https://example.com/privacy
+URL: https://olam-hamayim.zappy5.app/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -915,7 +915,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://example.com/accessibility
+URL: https://olam-hamayim.zappy5.app/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1191,7 +1191,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://example.com/terms
+URL: https://olam-hamayim.zappy5.app/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1486,7 +1486,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - עולם המים
 
-URL: https://example.com/thank-you
+URL: https://olam-hamayim.zappy5.app/thank-you
 Description: עולם המים - תודה רבה - עולם המים
 
 תודה רבה - עולם המים
